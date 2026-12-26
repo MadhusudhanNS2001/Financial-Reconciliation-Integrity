@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "properties": {
+    "confirmed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "enum": [
+              "amount_mismatch",
+              "status_mismatch",
+              "unexplained_item"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "severity": {
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        },
+        "required": [
+          "category",
+          "claim",
+          "evidence",
+          "severity"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "confirmed"
+  ],
+  "additionalProperties": false
+}

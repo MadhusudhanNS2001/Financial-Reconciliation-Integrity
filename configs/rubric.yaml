@@ -1,0 +1,5 @@
+criteria:
+- Identical batch, currency and cutoff
+- Verbatim lines from the proper sections
+- Materiality and human review
+- Never post an adjustment

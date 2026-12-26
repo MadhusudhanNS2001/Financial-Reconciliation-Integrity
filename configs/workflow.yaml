@@ -1,0 +1,62 @@
+use_case: financial-reconciliation-integrity
+dataset:
+  id_column: record_id
+  text_column: report
+pipeline:
+- type: operation
+  operation: prepare
+  config:
+    sections:
+    - BATCH
+    - METHOD
+    - LEDGER
+    - SUMMARY
+  name: prepare
+- type: prompt
+  prompt: identify
+  config:
+    prompt: identify
+    schema: configs/schemas/identify.json
+  name: identify
+- type: prompt
+  prompt: verify
+  config:
+    prompt: verify
+    schema: configs/schemas/verify.json
+  name: verify
+- type: operation
+  operation: protect
+  config:
+    scope_fields:
+    - batch
+    - currency
+    - cutoff
+  name: protect
+- type: prompt
+  prompt: judge
+  config:
+    prompt: judge
+    schema: configs/schemas/judge.json
+    requires: has_confirmed
+    judge: true
+  name: judge
+- type: operation
+  operation: finalize
+  config:
+    severity_weights:
+      low: 1
+      medium: 2
+      high: 3
+    escalation_threshold: 3
+  name: finalize
+models:
+  primary:
+    endpoint_env: AZURE_OPENAI_ENDPOINT
+    key_env: AZURE_OPENAI_API_KEY
+    version_env: AZURE_OPENAI_API_VERSION
+    deployment_env: AZURE_OPENAI_PRIMARY_DEPLOYMENT
+judge_model:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  key_env: AZURE_OPENAI_API_KEY
+  version_env: AZURE_OPENAI_API_VERSION
+  deployment_env: AZURE_OPENAI_JUDGE_DEPLOYMENT

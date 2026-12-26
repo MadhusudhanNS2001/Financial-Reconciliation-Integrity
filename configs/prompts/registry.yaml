@@ -1,0 +1,15 @@
+identify:
+  default:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/identify/default/1.0.0.yaml
+verify:
+  default:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/verify/default/1.0.0.yaml
+judge:
+  default:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/judge/default/1.0.0.yaml

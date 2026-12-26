@@ -1,0 +1,65 @@
+record_id,report
+REC-001,"BATCH:
+batch=B1 currency=USD cutoff=2026-01-31
+METHOD:
+Compare closing ledger to summary.
+LEDGER:
+batch=B1 currency=USD cutoff=2026-01-31 status=open amount=9.50
+SUMMARY:
+batch=B1 currency=USD cutoff=2026-01-31 status=closed"
+REC-002,"BATCH:
+batch=B2 currency=USD cutoff=2026-01-31
+METHOD:
+Compare closing ledger to summary.
+LEDGER:
+batch=B2 currency=USD cutoff=2026-01-31 status=closed amount=9.50
+SUMMARY:
+batch=B2 currency=USD cutoff=2026-01-31 status=closed"
+REC-003,"BATCH:
+batch=B3 currency=USD cutoff=2026-01-31
+METHOD:
+Compare closing ledger to summary.
+LEDGER:
+batch=B3 currency=EUR cutoff=2026-01-31 status=open amount=9.50
+SUMMARY:
+batch=B3 currency=USD cutoff=2026-01-31 status=closed"
+REC-004,"BATCH:
+batch=B4 currency=USD cutoff=2026-01-31
+METHOD:
+Compare closing ledger to summary.
+LEDGER:
+batch=B4 currency=USD cutoff=2026-01-31 status=open amount=9.50
+SUMMARY:
+batch=B4 currency=USD cutoff=2026-01-31 status=closed"
+REC-005,"BATCH:
+batch=B5 currency=USD cutoff=2026-01-31
+METHOD:
+Compare closing ledger to summary.
+LEDGER:
+batch=B5 currency=USD cutoff=2026-01-31 status=open amount=9.50
+SUMMARY:
+batch=B5 currency=USD cutoff=2026-01-31 status=closed"
+REC-006,"BATCH:
+batch=B6 currency=USD cutoff=2026-01-31
+METHOD:
+Compare closing ledger to summary.
+LEDGER:
+batch=B6 currency=USD cutoff=2026-02-01 status=open amount=9.50
+SUMMARY:
+batch=B6 currency=USD cutoff=2026-01-31 status=closed"
+REC-007,"BATCH:
+batch=B7 currency=USD cutoff=2026-01-31
+METHOD:
+Compare closing ledger to summary.
+LEDGER:
+batch=B99 currency=USD cutoff=2026-01-31 status=open amount=9.50
+SUMMARY:
+batch=B7 currency=USD cutoff=2026-01-31 status=closed"
+REC-008,"BATCH:
+batch=B8 currency=USD cutoff=2026-01-31
+METHOD:
+Compare closing ledger to summary.
+LEDGER:
+batch=B8 currency=USD cutoff=2026-01-31 status=open amount=9.50
+SUMMARY:
+batch=B8 currency=USD cutoff=2026-01-31 status=closed"

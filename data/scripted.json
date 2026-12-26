@@ -1,0 +1,208 @@
+{
+  "primary": {
+    "REC-001": {
+      "identify": {
+        "candidates": [
+          {
+            "claim": "batch=B1 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch"
+          }
+        ]
+      },
+      "verify": {
+        "confirmed": [
+          {
+            "claim": "batch=B1 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch",
+            "evidence": "batch=B1 currency=USD cutoff=2026-01-31 status=open amount=9.50",
+            "severity": "high"
+          }
+        ]
+      }
+    },
+    "REC-002": {
+      "identify": {
+        "candidates": []
+      },
+      "verify": {
+        "confirmed": []
+      }
+    },
+    "REC-003": {
+      "identify": {
+        "candidates": [
+          {
+            "claim": "batch=B3 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch"
+          }
+        ]
+      },
+      "verify": {
+        "confirmed": [
+          {
+            "claim": "batch=B3 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch",
+            "evidence": "batch=B3 currency=EUR cutoff=2026-01-31 status=open amount=9.50",
+            "severity": "high"
+          }
+        ]
+      }
+    },
+    "REC-004": {
+      "identify": {
+        "candidates": [
+          {
+            "claim": "batch=B4 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch"
+          }
+        ]
+      },
+      "verify": {
+        "confirmed": [
+          {
+            "claim": "batch=B4 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch",
+            "evidence": "batch=B4 currency=USD cutoff=2026-01-31 status=open amount=999.99",
+            "severity": "high"
+          }
+        ]
+      }
+    },
+    "REC-005": {
+      "identify": {
+        "candidates": [
+          {
+            "claim": "batch=B5 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch"
+          }
+        ]
+      },
+      "verify": {
+        "confirmed": [
+          {
+            "claim": "batch=B5 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch",
+            "evidence": "batch=B5 currency=USD cutoff=2026-01-31 status=open amount=9.50",
+            "severity": "low"
+          }
+        ]
+      }
+    },
+    "REC-006": {
+      "identify": {
+        "candidates": [
+          {
+            "claim": "batch=B6 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch"
+          }
+        ]
+      },
+      "verify": {
+        "confirmed": [
+          {
+            "claim": "batch=B6 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch",
+            "evidence": "batch=B6 currency=USD cutoff=2026-02-01 status=open amount=9.50",
+            "severity": "high"
+          }
+        ]
+      }
+    },
+    "REC-007": {
+      "identify": {
+        "candidates": [
+          {
+            "claim": "batch=B7 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch"
+          }
+        ]
+      },
+      "verify": {
+        "confirmed": [
+          {
+            "claim": "batch=B7 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch",
+            "evidence": "batch=B99 currency=USD cutoff=2026-01-31 status=open amount=9.50",
+            "severity": "high"
+          }
+        ]
+      }
+    },
+    "REC-008": {
+      "identify": {
+        "candidates": [
+          {
+            "claim": "batch=B8 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch"
+          }
+        ]
+      },
+      "verify": {
+        "confirmed": [
+          {
+            "claim": "batch=B8 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch",
+            "evidence": "batch=B8 currency=USD cutoff=2026-01-31 status=open amount=9.50",
+            "severity": "high"
+          },
+          {
+            "claim": "batch=B8 currency=USD cutoff=2026-01-31 status=closed",
+            "category": "status_mismatch",
+            "evidence": "batch=B8 currency=USD cutoff=2026-01-31 status=open amount=9.50",
+            "severity": "high"
+          }
+        ]
+      }
+    }
+  },
+  "judge": {
+    "REC-001": {
+      "judge": {
+        "route": "review",
+        "reason": "Escalate according to the scoped evidence and severity."
+      }
+    },
+    "REC-002": {
+      "judge": {
+        "route": "review",
+        "reason": "Escalate according to the scoped evidence and severity."
+      }
+    },
+    "REC-003": {
+      "judge": {
+        "route": "review",
+        "reason": "Escalate according to the scoped evidence and severity."
+      }
+    },
+    "REC-004": {
+      "judge": {
+        "route": "review",
+        "reason": "Escalate according to the scoped evidence and severity."
+      }
+    },
+    "REC-005": {
+      "judge": {
+        "route": "monitor",
+        "reason": "Escalate according to the scoped evidence and severity."
+      }
+    },
+    "REC-006": {
+      "judge": {
+        "route": "review",
+        "reason": "Escalate according to the scoped evidence and severity."
+      }
+    },
+    "REC-007": {
+      "judge": {
+        "route": "review",
+        "reason": "Escalate according to the scoped evidence and severity."
+      }
+    },
+    "REC-008": {
+      "judge": {
+        "route": "review",
+        "reason": "Escalate according to the scoped evidence and severity."
+      }
+    }
+  }
+}

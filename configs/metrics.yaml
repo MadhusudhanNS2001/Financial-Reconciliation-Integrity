@@ -1,0 +1,6 @@
+metrics:
+- severity_score
+- confirmed_count
+- rejected_count
+- review_required
+- decision_match

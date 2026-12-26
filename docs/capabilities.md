@@ -1,0 +1,3 @@
+# Capability notes
+
+The workflow parser and prompt renderer are carried forward from the snapshot. The batch runner, prompt registry, domain preprocessors, score contracts and output schema were adapted to standalone use. The original production data readers, workspace bindings, deployment jobs, dashboard publication, secondary table exporters, and historical compatibility interfaces are not included. Output columns and metric names are not a drop-in replacement. Review flags are recorded in the result; no external review queue is connected. Hosted model inference, Databricks Delta writes and remote MLflow were not verified in this environment. Offline scripted replies validate wiring, not model quality or byte-for-byte parity.

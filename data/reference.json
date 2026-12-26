@@ -1,0 +1,26 @@
+{
+  "REC-001": {
+    "decision": "review"
+  },
+  "REC-002": {
+    "decision": "clear"
+  },
+  "REC-003": {
+    "decision": "clear"
+  },
+  "REC-004": {
+    "decision": "clear"
+  },
+  "REC-005": {
+    "decision": "monitor"
+  },
+  "REC-006": {
+    "decision": "clear"
+  },
+  "REC-007": {
+    "decision": "clear"
+  },
+  "REC-008": {
+    "decision": "review"
+  }
+}
